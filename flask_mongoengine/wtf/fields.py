@@ -156,7 +156,7 @@ class NoneStringField(Field):
             self.data = None
 
     def _value(self):
-        return text_type(self.data) if self.data else None
+        return unicode(self.data) if self.data else None
 
 
 
