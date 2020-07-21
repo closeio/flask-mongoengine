@@ -15,9 +15,9 @@ import socketserver
 
 import pymongo
 import pymongo.collection
+import pymongo.command_cursor
 import pymongo.cursor
 import pymongo.helpers
-import pymongo.command_cursor
 
 from flask import g
 
