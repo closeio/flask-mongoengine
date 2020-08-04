@@ -44,7 +44,7 @@ class MongoEngine(object):
                 'username': app.config.get('MONGODB_USERNAME', None),
                 'password': app.config.get('MONGODB_PASSWORD', None),
                 'host': app.config.get('MONGODB_HOST', None),
-                'port': int(app.config.get('MONGODB_PORT', 0)) or None
+                'port': int(app.config.get('MONGODB_PORT', 0)) or None,
             }
 
         conn_settings = dict([
